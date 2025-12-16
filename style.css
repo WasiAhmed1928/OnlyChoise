@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    /* background-color: rgb(0, 0, 0); */
+}
+
+/* navbar starts here */
+.nav1{
+    width: 100%;
+    height: 150px;
+    background-color: rgb(53, 51, 51);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-search input{
+    padding: 10px 85px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    font-size: 15px;
+    border: none;
+    text-align: center;
+}
+
+.nav-search:focus{
+    border: 1px solid black;
+}
+
+.nav-search{
+    display: flex;
+}
+
+.search-icon{
+    width: 40px;
+    height: 37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(236, 176, 13);
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.search-icon:hover{
+    cursor: pointer;
+    background-color: rgb(207, 155, 12);
+    transition: 0.3s;
+}
+
+.nav-logo:hover{
+    cursor: pointer;
+}
+
+.nav-icons{
+    color: white;
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+    margin-right: 50px;
+}
+
+.nav-icons p i{
+    padding: 15px;
+}
+
+.nav-icons p:hover{
+    cursor: pointer;
+    font-style: italic;
+    text-decoration: underline;
+    transition: 0.2s;
+}
+
+.nav2{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(37, 37, 37);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav2-list ul a{
+    color: white;
+    padding: 25px;
+}
+
+.nav2-list ul a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    transition: 0.2s;
+}
+/* navbar ends here */
+
+/* section 1 starts here */
+.sec1{
+    width: 100%;
+    height: 750px;
+    background-image: url("./assets/img2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.sec1-content{
+    padding-top: 100px;
+    padding-left: 50px;
+}
+
+.sec1-content h1{
+    font-size: 150px;
+    color: rgb(43, 40, 40);
+}
+
+.sec1-content h2{
+    font-size: 75px;
+    margin-top: -50px;
+    color: rgb(43, 40, 40);
+}
+
+.sec1-content h3{
+    font-size: 50px;
+    margin-bottom: -50px;
+    margin-left: 8px;
+    color: rgb(231, 24, 24);
+}
+
+.sec1-content a{
+    margin-left: -30px;
+    color: rgb(231, 24, 24);
+}
+
+.sec1-logo{
+    width: 20%;
+    height: 200px;
+    background-image: url("./assets/logo1.jpg");
+    background-size: cover;
+    background-position: center;
+    margin-left: 52px;
+    border-radius: 10px;
+}
+
+.sec1-btn button{
+    padding: 10px 20px;
+    margin-left: 130px;
+    margin-top: 15px;
+    border-radius: 18px;
+    border: none;
+    background-color: rgb(231, 24, 24);
+    color: white;
+    font-size: 15px;
+}
+
+.sec1-btn button:hover{
+    cursor: pointer;
+    background-color: red;
+    transition: 0.4s;
+}
+/* section 1 ends here */
+
+/* section 2 starts here */
+.sec2{
+    /* width: 100%; */
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    row-gap: 250px;
+    margin-top: 50px;
+    margin-bottom: 220px;
+}
+.cart1-content{
+    width: 100%;
+    height: 200px;
+    background-image: url("./assets/img1.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.content1{
+    padding-top: 250px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px rgb(192, 192, 192);
+}
+
+.p1{
+    font-size: 18px;
+    color: rgb(46, 46, 46);
+    margin-top: -15px;
+}
+
+.p2{
+    font-size: 20px;
+    color: rgb(224, 191, 0);
+}
+
+.cart1-content button{
+    padding: 8px 20px;
+    border: 1px solid red;
+    color: red;
+    border-radius: 20px;
+    margin-top: 20px;
+    background-color: rgb(243, 243, 243);
+}
+
+.cart1-content button:hover{
+    cursor: pointer;
+    background-color: red;
+    color: white;
+    transition: 0.4s;
+}
+
+.cart1-content:hover{
+    cursor: pointer;
+}
+/* section 2 ends here */
+
+/* footer starts here */
+footer{
+
+}
+
+.top a{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(46, 44, 44);
+    display: flex;
+    color: white;
+    font-size: 0.90rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.top a:hover{
+    cursor: pointer;
+}
+
+.footer-list{
+    width: 100%;
+    height: 450px;
+    background-color: rgb(17, 17, 17);
+    color: rgb(243, 240, 240);
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+}
+
+.f-list1 ul li{
+    list-style: none;
+    padding: 10px;
+    font-size: 0.80rem;
+}
+
+.f-list2 ul li{
+    list-style: none;
+    padding: 10px;
+    font-size: 0.80rem;
+}
+
+.f-list3 ul li{
+    list-style: none;
+    padding: 10px;
+    font-size: 0.80rem;
+}
+
+.footer-list p{
+    margin-left: 8px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.footer-list ul li:hover{
+    cursor: pointer;
+}
+
+.num-email:hover{
+    text-decoration: underline;
+}
+
+.footer-icons{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(29, 29, 29);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    gap: 20px;
+}
+
+.footer-icons a:hover{
+    cursor: pointer;
+}
+
+.lp{
+    width: 100%;
+    height: 30px;
+    background-color: rgb(29, 29, 29);
+    color: white;
+    font-size: 0.70rem;
+    text-align: center;
+    margin-top: 1px;
+    padding-top: 8px;
+}
+/* footer ends here */
